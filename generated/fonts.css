@@ -1,0 +1,197 @@
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Thin.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Thin.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-ThinItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-ThinItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-ThinItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-ExtraLight.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-ExtraLight.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-ExtraLightItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-ExtraLightItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Light.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Light.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-LightItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-LightItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Regular.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Regular.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Italic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Italic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Medium.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Medium.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-MediumItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-MediumItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-SemiBold.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-SemiBold.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-SemiBoldItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-SemiBoldItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Bold.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Bold.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-BoldItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-BoldItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-ExtraBold.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-ExtraBold.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-ExtraBoldItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-ExtraBoldItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-ExtraBoldItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-Black.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-Black.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src:
+    url('dm-sans/fonts/DMSans-BlackItalic.woff2') format('woff2'),
+    url('dm-sans/fonts/DMSans-BlackItalic.woff') format('woff'),
+    url('dm-sans/fonts/DMSans-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

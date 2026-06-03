@@ -1,0 +1,18 @@
+{% for family in families %}
+{% for face in family.faces %}
+@font-face {
+  font-family: '{{ face.family }}';
+{{ render_sources(face.sources) }}
+  font-weight: {{ render_weight(face.weight) }};
+{% if face.font_stretch %}
+  font-stretch: {{ face.font_stretch }};
+{% endif %}
+  font-style: {{ ('oblique ' ~ face.oblique) if face.oblique else face.style }};
+  font-display: {{ face.font_display }};
+{% if face.unicode_range %}
+  unicode-range: {{ face.unicode_range }};
+{% endif %}
+}
+
+{% endfor %}
+{% endfor %}

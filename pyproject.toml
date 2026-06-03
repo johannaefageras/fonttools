@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fontface-generator"
+version = "0.1.0"
+description = "Generate @font-face CSS from font metadata."
+readme = "fontface-generator-brief.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fonttools[woff]>=4.0,<5.0",
+    "pydantic>=2,<3",
+    "jinja2>=3,<4",
+    "typer>=0.12,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<9",
+]
+
+[project.scripts]
+fontface = "fontface_generator.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["fontface_generator*"]
+
+[tool.setuptools.package-data]
+fontface_generator = ["templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
